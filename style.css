@@ -606,6 +606,16 @@ strong { color: var(--text-primary); font-weight: 600; }
   gap: 1rem;
 }
 
+.project-card--upcoming {
+  justify-content: center;
+}
+
+.project-card--active {
+  text-align: left;
+  align-items: stretch;
+  gap: 0.9rem;
+}
+
 .project-card__badge {
   position: absolute; top: 1rem; right: 1rem;
   font-size: 0.65rem; font-family: var(--font-mono);
@@ -614,16 +624,159 @@ strong { color: var(--text-primary); font-weight: 600; }
   border-radius: 50px; border: 1px solid rgba(255, 255, 255, 0.06);
 }
 
+.project-card__badge--active {
+  color: var(--text-primary);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.16);
+  font-weight: 500;
+}
+
 .project-card__icon {
   color: var(--text-muted); margin-bottom: 0.5rem;
   transition: color var(--transition-smooth);
 }
 .project-card:hover .project-card__icon { color: var(--text-secondary); }
 
+.project-card--active .project-card__icon {
+  margin-bottom: 0;
+  color: var(--text-primary);
+}
+
 .project-card__title { font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em; }
+.project-card--active .project-card__title { font-size: 1.35rem; font-weight: 700; }
+
 .project-card__desc { color: var(--text-muted); font-size: 0.9rem; font-style: italic; }
+.project-card--active .project-card__desc {
+  color: var(--text-secondary);
+  font-size: 0.86rem;
+  font-style: normal;
+  line-height: 1.6;
+}
+
+.project-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-top: 0.2rem;
+}
+
+.project-card__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.project-card__feature-icon {
+  color: var(--text-primary);
+  display: inline-flex;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  opacity: 0.85;
+}
+
+.project-card__feature-text strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.project-card__summary {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-left: 2.5px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 0.9rem;
+  margin-top: 0.25rem;
+}
+
+.project-card__summary-header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-primary);
+  margin-bottom: 0.35rem;
+}
+
+.project-card__summary p {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
 
 .project-card__tags { display: flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center; margin-top: 0.5rem; }
+.project-card--active .project-card__tags {
+  justify-content: flex-start;
+  margin-top: auto;
+  padding-top: 0.4rem;
+}
+
+.project-card__title-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: color var(--transition-fast);
+}
+
+.project-card__title-link:hover {
+  color: #ffffff;
+}
+
+.project-card__title-link svg {
+  opacity: 0.6;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.project-card__title-link:hover svg {
+  transform: translate(2px, -2px);
+  opacity: 1;
+}
+
+.project-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  margin-top: 0.4rem;
+}
+
+.project-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--text-primary);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.42rem 0.95rem;
+  border-radius: 50px;
+  transition: background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), color var(--transition-fast);
+}
+
+.project-card__link:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.25);
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.project-card__link svg {
+  transition: transform var(--transition-fast);
+}
+
+.project-card__link:hover svg {
+  transform: translate(2px, -2px);
+}
 
 .tag {
   font-size: 0.7rem; font-family: var(--font-mono); color: var(--text-muted);

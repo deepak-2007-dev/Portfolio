@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=8" />
+  <link rel="stylesheet" href="style.css?v=10" />
 </head>
 <body>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -118,19 +118,127 @@
     <div class="container">
       <h2 class="section__title reveal"><span class="section__number">02.</span> Projects</h2>
       <div class="projects__grid">
-        <div class="glass-card project-card project-card--upcoming reveal">
-          <div class="project-card__badge">Coming Soon</div>
-          <div class="project-card__icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-          <h3 class="project-card__title">Project Alpha</h3>
-          <p class="project-card__desc">Upcoming...</p>
-          <div class="project-card__tags"><span class="tag">TBD</span></div>
+        <div class="glass-card project-card project-card--active reveal">
+          <div class="project-card__badge project-card__badge--active">Web App</div>
+          <div class="project-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+              <path d="m9 16 2 2 4-4"/>
+            </svg>
+          </div>
+          <h3 class="project-card__title">
+            <a href="https://www.vinterbash.co.in/" target="_blank" rel="noopener noreferrer" class="project-card__title-link" title="Visit Vinterbash live website">
+              Vinterbash
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-card__desc">A centralized paperless platform built to simplify inter-school event management by unifying registrations, score tracking, and live announcements.</p>
+
+          <div class="project-card__details">
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>Schools:</strong> Online registration &amp; rule-compliant team creation.</div>
+            </div>
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>Judges:</strong> Live scoring with automated WhatsApp API result broadcast to emcees.</div>
+            </div>
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>Attendees &amp; Organisers:</strong> Live schedules, venues, rule books &amp; real-time event updates.</div>
+            </div>
+          </div>
+
+          <div class="project-card__summary">
+            <div class="project-card__summary-header">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <span>Summary</span>
+            </div>
+            <p>An end-to-end, paperless event management ecosystem that eliminates manual paperwork and accelerates announcement delivery through automated workflows and WhatsApp integration.</p>
+          </div>
+
+          <div class="project-card__tags">
+            <span class="tag">Web App</span>
+            <span class="tag">WhatsApp API</span>
+            <span class="tag">Event Tech</span>
+            <span class="tag">Paperless</span>
+          </div>
+
+          <div class="project-card__actions">
+            <a href="https://www.vinterbash.co.in/" target="_blank" rel="noopener noreferrer" class="project-card__link" title="Visit Vinterbash live website">
+              <span>Live Website</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
         </div>
-        <div class="glass-card project-card project-card--upcoming reveal">
-          <div class="project-card__badge">Coming Soon</div>
-          <div class="project-card__icon"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-          <h3 class="project-card__title">Project Beta</h3>
-          <p class="project-card__desc">Upcoming...</p>
-          <div class="project-card__tags"><span class="tag">TBD</span></div>
+        <div class="glass-card project-card project-card--active reveal">
+          <div class="project-card__badge project-card__badge--active">E-Commerce</div>
+          <div class="project-card__icon">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+          </div>
+          <h3 class="project-card__title">
+            <a href="https://e-mart.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-card__title-link" title="Visit E-Mart live website">
+              E-Mart
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </h3>
+          <p class="project-card__desc">A modern, responsive e-commerce web platform engineered with vanilla web technologies to deliver an intuitive shopping experience and frictionless checkout.</p>
+
+          <div class="project-card__details">
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>Product Catalog &amp; Cart:</strong> Dynamic showcase with essential details and personalized item management.</div>
+            </div>
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>WhatsApp Checkout:</strong> Streamlined order dispatching finalized cart items directly via WhatsApp.</div>
+            </div>
+            <div class="project-card__feature">
+              <span class="project-card__feature-icon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <div class="project-card__feature-text"><strong>Responsive Interface:</strong> Fully adaptive layout ensuring smooth navigation on mobile and desktop.</div>
+            </div>
+          </div>
+
+          <div class="project-card__summary">
+            <div class="project-card__summary-header">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+              <span>Summary</span>
+            </div>
+            <p>A lightweight, client-side e-commerce store built with HTML, CSS, and JavaScript that pairs an interactive product cart with direct WhatsApp order placement for fast conversion.</p>
+          </div>
+
+          <div class="project-card__tags">
+            <span class="tag">HTML / CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">WhatsApp Checkout</span>
+            <span class="tag">Responsive UI</span>
+          </div>
+
+          <div class="project-card__actions">
+            <a href="https://e-mart.pages.dev/" target="_blank" rel="noopener noreferrer" class="project-card__link" title="Visit E-Mart live website">
+              <span>Live Website</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            </a>
+          </div>
         </div>
         <div class="glass-card project-card project-card--upcoming reveal">
           <div class="project-card__badge">Coming Soon</div>
